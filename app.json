@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "StudyApp",
+    "slug": "study-app",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "version": "1.0.0",
+    "android": {
+      "package": "com.yourcompany.studyapp",
+      "permissions": [
+        "RECORD_AUDIO",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_EXTERNAL_STORAGE",
+        "INTERNET"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bc04ac3b-9c70-4a46-9acf-a773d94452b0"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.yourcompany.studyapp",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app needs access to your microphone to record lectures for transcription and study purposes.",
+        "NSCameraUsageDescription": "This app may need camera access for future features."
+      }
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone to record lectures."
+        }
+      ]
+    ]
+  }
+}
